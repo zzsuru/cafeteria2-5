@@ -1,0 +1,17 @@
+# Node / env
+node_modules/
+.env
+
+# PHP/uploads
+cafeteria2-5/assest/uploads/
+assest/uploads/
+
+# Composer
+vendor/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
